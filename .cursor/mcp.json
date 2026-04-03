@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "screen-analyzer": {
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": ["${workspaceFolder}/analyzer/server.py"],
+      "env": {}
+    }
+  }
+}

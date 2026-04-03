@@ -1,0 +1,9 @@
+mcp>=1.0.0
+mss>=9.0.0
+pillow>=10.0.0
+pytesseract>=0.3.10
+
+# Desktop app (python -m app.main)
+PySide6>=6.6.0
+opencv-python-headless>=4.8.0
+numpy>=1.24.0

@@ -1,0 +1,17 @@
+---
+description: Use screen analyzer tools for visible Python, terminals, and tracebacks
+globs: []
+alwaysApply: true
+---
+
+When the user asks about visible code, a tutorial, terminal output, or a selected screen region:
+
+1. First call the screen-analyzer MCP tools.
+2. Determine whether the visible content is Python, terminal output, traceback, or non-code.
+3. If Python, explain it line by line.
+4. List imports, functions, classes, and likely data flow.
+5. Flag likely bugs, syntax issues, undefined names, and suspicious logic.
+6. Stay grounded in the extracted text and do not invent hidden code.
+7. If the content is terminal output, summarize the error and propose the next fix.
+
+Cursor Rules are the supported place to add project-level agent behavior.
